@@ -1,0 +1,86 @@
+.note-card-container {
+  position: relative;
+  display: flex;
+  margin: 10px;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+/* Modern Card Style */
+.note-card {
+  border-radius: 16px;
+  border: 1px solid rgba(230, 230, 230, 0.6);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 18px;
+  width: 280px;
+  min-height: 200px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Text Styles */
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #495057;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+/* Hover Buttons (hidden by default) */
+.note-actions {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.note-card:hover .note-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Icon Buttons */
+.icon-btn {
+  border: none;
+  background: transparent;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.2);
+}
+
+.edit-btn {
+  color: #0d6efd;
+}
+
+.delete-btn {
+  color: #dc3545;
+}
+
+/* Edit Mode Inputs */
+input.form-control,
+textarea.form-control {
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+  box-shadow: none;
+  transition: border-color 0.2s ease;
+}
+
+input.form-control:focus,
+textarea.form-control:focus {
+  border-color: #0d6efd;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.1);
+}
